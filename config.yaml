@@ -1,0 +1,71 @@
+# 麻将手牌识别Demo配置文件
+app:
+  name: "麻将手牌识别Demo"
+  version: "1.0.0"
+  window:
+    width: 1200
+    height: 800
+    title: "麻将手牌识别Demo - YOLOv8"
+
+# 模型配置
+model:
+  default_path: "runs/detect/train5/weights/best.pt"
+  confidence_threshold: 0.5
+  iou_threshold: 0.45
+  device: "auto"  # auto, cpu, 0, 1, 2...
+  
+  # 模型优化配置
+  optimization:
+    enable_fp16: true          # 启用半精度推理 (GPU)
+    enable_warmup: true        # 启用模型预热 (GPU)
+    warmup_iterations: 10      # 预热迭代次数
+    enable_tensorrt: false     # 启用TensorRT加速 
+    enable_onnx: false         # 启用ONNX优化 
+    batch_size: 1              # 推理批次大小
+    input_size: [640, 640]     # 输入图像尺寸
+
+# 检测配置
+detection:
+  fps_target: 10
+  capture_interval: 0.1  # 秒
+  max_history: 1000  # 最大历史记录数
+
+# 屏幕捕获配置
+capture:
+  default_region: null  # (x, y, width, height)
+  auto_adjust: true
+  scale_factor: 1.0
+
+# 类别配置
+classes:
+  names: [
+    '1wan', '2wan', '3wan', '4wan', '5wan', '6wan', '7wan', '8wan', '9wan',
+    '1tong', '2tong', '3tong', '4tong', '5tong', '6tong', '7tong', '8tong', '9tong',
+    '1tiao', '2tiao', '3tiao', '4tiao', '5tiao', '6tiao', '7tiao', '8tiao', '9tiao',
+    'dongfeng', 'nanfeng', 'xifeng', 'beifeng', 'hongzhong', 'facai', 'baiban'
+  ]
+  colors: [
+    [255, 0, 0],    # 红色 - 万子
+    [0, 255, 0],    # 绿色 - 筒子
+    [0, 0, 255],    # 蓝色 - 条子
+    [255, 255, 0],  # 黄色 - 风牌
+    [255, 0, 255],  # 紫色 - 箭牌
+    [0, 255, 255]   # 青色 - 白板
+  ]
+
+# 界面配置
+ui:
+  theme: "default"
+  language: "zh_CN"
+  font_size: 10
+  colors:
+    background: "#2b2b2b"
+    foreground: "#ffffff"
+    accent: "#007acc"
+
+# 输出配置
+output:
+  save_format: ["txt", "json"]
+  auto_save: false
+  save_interval: 60  # 秒
+  output_dir: "./output"

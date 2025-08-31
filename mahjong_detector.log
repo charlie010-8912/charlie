@@ -1,0 +1,413 @@
+2025-08-29 18:29:22,448 - INFO - 配置文件加载成功
+2025-08-29 18:29:22,951 - INFO - 模型加载成功
+2025-08-29 18:30:41,007 - INFO - 设置捕获区域: (851.0, 508.0) 1055.0x147.0
+2025-08-29 18:30:44,072 - INFO - 开始实时检测
+2025-08-29 18:32:17,752 - INFO - 停止检测
+2025-08-29 19:09:19,588 - INFO - 配置文件加载成功
+2025-08-29 19:09:20,205 - INFO - 模型加载成功
+2025-08-29 19:13:13,872 - INFO - 设置捕获区域: (845.0, 513.0) 1061.0x141.0
+2025-08-29 19:13:20,194 - INFO - 开始实时检测
+2025-08-29 19:14:57,083 - INFO - 停止检测
+2025-08-29 19:15:11,381 - INFO - JSON结果已导出到: C:/Users/25254/Desktop/majo/json/6.json
+2025-08-29 20:54:05,397 - INFO - 配置文件加载成功
+2025-08-29 20:54:06,229 - INFO - 模型加载成功
+2025-08-29 20:56:56,872 - INFO - 设置捕获区域: (1059.0, 418.0) 825.0x94.0
+2025-08-29 20:57:01,237 - INFO - 开始实时检测
+2025-08-29 20:57:06,430 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:07,535 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:08,652 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:09,775 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:10,915 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:12,047 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:13,175 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:14,333 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:15,470 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:16,611 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:17,737 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:18,885 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:20,013 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:21,148 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:22,283 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:23,408 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:24,529 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:25,658 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:26,769 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:27,905 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:29,026 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:30,160 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:31,290 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:32,422 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:33,546 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:34,650 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:35,771 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:36,898 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:38,025 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:39,145 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:40,253 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:41,380 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:42,514 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:43,649 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:44,775 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:45,894 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:47,029 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:57:48,037 - INFO - 停止检测
+2025-08-29 20:58:04,997 - INFO - JSON结果已导出到: C:/Users/25254/Desktop/majo/json/c1.json
+2025-08-29 20:59:20,110 - INFO - 开始实时检测
+2025-08-29 20:59:20,248 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:59:21,370 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:59:22,479 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:59:23,600 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:59:24,705 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:59:25,917 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:59:26,189 - INFO - 设置捕获区域: (1065.0, 399.0) 814.0x114.0
+2025-08-29 20:59:27,713 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:59:28,820 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:59:29,918 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:59:31,023 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:59:32,137 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:59:33,240 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:59:34,351 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:59:35,460 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:59:36,571 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:59:37,672 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 20:59:38,680 - INFO - 停止检测
+2025-08-29 20:59:50,296 - INFO - JSON结果已导出到: C:/Users/25254/Desktop/majo/json/c2.json
+2025-08-29 21:30:05,350 - INFO - 配置文件加载成功
+2025-08-29 21:30:05,807 - INFO - 模型加载成功
+2025-08-29 21:30:47,003 - INFO - 动态区域调整已禁用
+2025-08-29 21:30:47,855 - INFO - 动态区域调整已启用
+2025-08-29 21:31:45,164 - INFO - 设置捕获区域: (776.0, 417.0) 823.0x101.0
+2025-08-29 21:31:46,889 - INFO - 开始实时检测
+2025-08-29 21:31:52,401 - INFO - 警告：记录结构验证失败，跳过添加
+2025-08-29 21:31:52,776 - INFO - 警告：记录结构验证失败，跳过添加
+2025-08-29 21:31:52,999 - INFO - 警告：记录结构验证失败，跳过添加
+2025-08-29 21:31:53,224 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:31:54,333 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:31:55,455 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:31:56,561 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:31:57,685 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:31:58,813 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:31:59,950 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:01,075 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:02,195 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:03,324 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:04,461 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:05,614 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:06,737 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:07,861 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:08,970 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:10,087 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:11,209 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:12,338 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:13,462 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:14,598 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:15,726 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:16,860 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:17,994 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:19,125 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:20,256 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:21,376 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:22,510 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:23,641 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:24,776 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:25,891 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:27,031 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:28,157 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:29,292 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:30,425 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:31,555 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:32:32,560 - INFO - 停止检测
+2025-08-29 21:33:14,646 - INFO - 检测结果已清空
+2025-08-29 21:33:19,522 - INFO - 开始实时检测
+2025-08-29 21:33:19,670 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:20,774 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:21,864 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:22,962 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:24,069 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:25,184 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:26,274 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:27,371 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:28,473 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:29,597 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:30,802 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:31,908 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:33,007 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:34,115 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:35,216 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:36,318 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:37,433 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:38,530 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:39,627 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:33:40,646 - INFO - 停止检测
+2025-08-29 21:44:12,037 - INFO - 配置文件加载成功
+2025-08-29 21:44:12,445 - INFO - 模型加载成功
+2025-08-29 21:44:19,596 - INFO - 动态区域调整已禁用
+2025-08-29 21:44:20,043 - INFO - 动态区域调整已启用
+2025-08-29 21:44:47,560 - INFO - 设置捕获区域: (781.0, 424.0) 817.0x91.0
+2025-08-29 21:45:02,006 - INFO - 开始实时检测
+2025-08-29 21:45:05,461 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:06,574 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:07,691 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:08,791 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:09,911 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:11,032 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:12,161 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:13,274 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:14,410 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:15,530 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:16,644 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:17,764 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:18,884 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:20,003 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:21,147 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:22,287 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:23,407 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:24,536 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:25,657 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:26,777 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:27,907 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:29,016 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:30,146 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:31,278 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:32,408 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:33,533 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:34,673 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:35,795 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:36,923 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:38,060 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:39,181 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:40,309 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:41,431 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:42,567 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:43,704 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:44,815 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:45,945 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:47,075 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:48,194 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:49,326 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:50,461 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:51,593 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:52,702 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:53,811 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:54,942 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:45:55,958 - INFO - 停止检测
+2025-08-29 21:46:01,625 - INFO - 动态区域调整已禁用
+2025-08-29 21:46:04,967 - INFO - 导出JSON - detection_history长度: 3
+2025-08-29 21:46:04,974 - INFO - 导出JSON - detection_history类型: <class 'list'>
+2025-08-29 21:46:13,259 - INFO - JSON结果已导出到: C:/Users/25254/Desktop/majo/json/c3.json
+2025-08-29 21:46:25,092 - INFO - 开始实时检测
+2025-08-29 21:47:23,492 - INFO - 停止检测
+2025-08-29 21:47:24,659 - INFO - 导出JSON - detection_history长度: 267
+2025-08-29 21:47:24,660 - INFO - 导出JSON - detection_history类型: <class 'list'>
+2025-08-29 21:47:38,889 - INFO - JSON结果已导出到: C:/Users/25254/Desktop/majo/json/9.json
+2025-08-29 21:47:49,269 - INFO - 动态区域调整已启用
+2025-08-29 21:48:01,922 - INFO - 开始实时检测
+2025-08-29 21:48:02,069 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:48:03,184 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:48:04,307 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:48:05,423 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:48:06,532 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:48:07,632 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:48:08,752 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:48:09,861 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:48:10,972 - INFO - 检测错误: unsupported operand type(s) for +: 'int' and 'dict'
+2025-08-29 21:48:11,985 - INFO - 停止检测
+2025-08-29 21:48:19,472 - INFO - 导出JSON - detection_history长度: 267
+2025-08-29 21:48:19,474 - INFO - 导出JSON - detection_history类型: <class 'list'>
+2025-08-29 21:48:26,355 - INFO - JSON结果已导出到: C:/Users/25254/Desktop/majo/json/c4.json
+2025-08-29 23:14:47,972 - INFO - 配置文件加载成功
+2025-08-29 23:14:48,421 - INFO - 模型加载成功
+2025-08-29 23:16:21,248 - INFO - 动态区域调整已禁用
+2025-08-29 23:17:26,114 - INFO - 设置捕获区域: (853.0, 516.0) 1055.0x135.0
+2025-08-29 23:17:29,398 - INFO - 开始实时检测
+2025-08-29 23:19:11,017 - INFO - 动态区域调整已启用
+2025-08-29 23:20:43,646 - INFO - 动态调整捕获区域: 手牌3张 -> 区域(1128, 516) 250x135
+2025-08-29 23:20:43,867 - INFO - 动态调整捕获区域: 手牌0张 -> 区域(1203, 516) 200x135
+2025-08-29 23:20:44,072 - INFO - 动态调整捕获区域: 手牌1张 -> 区域(1178, 516) 200x135
+2025-08-29 23:20:44,236 - INFO - 动态调整捕获区域: 手牌0张 -> 区域(1203, 516) 200x135
+2025-08-29 23:20:44,412 - INFO - 动态调整捕获区域: 手牌1张 -> 区域(1178, 516) 200x135
+2025-08-29 23:20:44,589 - INFO - 动态调整捕获区域: 手牌0张 -> 区域(1203, 516) 200x135
+2025-08-29 23:20:44,763 - INFO - 动态调整捕获区域: 手牌1张 -> 区域(1178, 516) 200x135
+2025-08-29 23:21:15,647 - INFO - 停止检测
+2025-08-29 23:21:19,051 - INFO - 开始实时检测
+2025-08-29 23:21:23,966 - INFO - 停止检测
+2025-08-29 23:21:29,282 - INFO - 动态区域调整已禁用
+2025-08-29 23:21:34,133 - INFO - 开始实时检测
+2025-08-29 23:21:49,043 - INFO - 停止检测
+2025-08-29 23:33:25,949 - INFO - 配置文件加载成功
+2025-08-29 23:33:26,401 - INFO - 模型加载成功
+2025-08-29 23:33:44,082 - INFO - 设置捕获区域: (851.0, 519.0) 1059.0x135.0
+2025-08-29 23:33:50,681 - INFO - 开始实时检测
+2025-08-29 23:37:58,489 - INFO - 停止检测
+2025-08-29 23:38:02,340 - INFO - 导出JSON - detection_history长度: 1000
+2025-08-29 23:38:02,344 - INFO - 导出JSON - detection_history类型: <class 'list'>
+2025-08-29 23:38:10,617 - INFO - JSON结果已导出到: C:/Users/25254/Desktop/majo/json/10.json
+2025-08-29 23:43:38,451 - INFO - 配置文件加载成功
+2025-08-29 23:43:38,866 - INFO - 模型加载成功
+2025-08-30 00:23:08,616 - INFO - 配置文件加载成功
+2025-08-30 00:23:09,163 - INFO - 模型加载成功
+2025-08-30 01:30:22,527 - INFO - 配置文件加载成功
+2025-08-30 01:30:23,410 - INFO - 模型加载成功
+2025-08-30 01:31:35,622 - INFO - 设置捕获区域: (871.0, 433.0) 873.0x105.0
+2025-08-30 01:31:38,822 - INFO - 开始实时检测
+2025-08-30 01:32:52,077 - INFO - 停止检测
+2025-08-30 22:19:37,696 - INFO - 配置文件加载成功
+2025-08-30 22:23:08,625 - INFO - 配置文件加载成功
+2025-08-30 22:23:09,306 - INFO - 模型加载成功
+2025-08-30 22:25:00,849 - INFO - 配置文件加载成功
+2025-08-30 22:25:01,220 - INFO - 模型加载成功
+2025-08-30 23:31:02,620 - WARNING - 配置文件不存在，使用默认配置
+2025-08-30 23:31:03,372 - INFO - 使用设备: GPU: NVIDIA GeForce GTX 1060 3GB
+2025-08-30 23:31:04,970 - INFO - 启用半精度推理 (FP16)
+2025-08-30 23:31:06,591 - INFO - 开始模型预热... (迭代次数: 10)
+2025-08-30 23:31:18,535 - INFO - 模型预热进度: 1/10
+2025-08-30 23:31:18,643 - INFO - 模型预热进度: 4/10
+2025-08-30 23:31:18,749 - INFO - 模型预热进度: 7/10
+2025-08-30 23:31:18,800 - INFO - 模型预热进度: 10/10
+2025-08-30 23:31:18,806 - INFO - 模型预热完成
+2025-08-30 23:31:18,853 - INFO - 模型加载成功
+2025-08-30 23:38:47,521 - INFO - 配置文件加载成功
+2025-08-30 23:38:47,805 - INFO - 使用设备: GPU: NVIDIA GeForce GTX 1060 3GB
+2025-08-30 23:38:48,055 - INFO - 启用半精度推理 (FP16)
+2025-08-30 23:38:48,190 - INFO - 开始模型预热... (迭代次数: 10)
+2025-08-30 23:38:52,156 - INFO - 模型预热进度: 1/10
+2025-08-30 23:38:52,201 - INFO - 模型预热进度: 4/10
+2025-08-30 23:38:52,250 - INFO - 模型预热进度: 7/10
+2025-08-30 23:38:52,294 - INFO - 模型预热进度: 10/10
+2025-08-30 23:38:52,300 - INFO - 模型预热完成
+2025-08-30 23:38:52,303 - INFO - 模型加载成功
+2025-08-30 23:40:56,196 - INFO - 配置文件加载成功
+2025-08-30 23:40:56,408 - INFO - 使用设备: GPU: NVIDIA GeForce GTX 1060 3GB
+2025-08-30 23:40:56,575 - INFO - 启用半精度推理 (FP16)
+2025-08-30 23:40:56,676 - INFO - 开始模型预热... (迭代次数: 10)
+2025-08-30 23:40:59,021 - INFO - 模型预热进度: 1/10
+2025-08-30 23:40:59,063 - INFO - 模型预热进度: 4/10
+2025-08-30 23:40:59,105 - INFO - 模型预热进度: 7/10
+2025-08-30 23:40:59,153 - INFO - 模型预热进度: 10/10
+2025-08-30 23:40:59,160 - INFO - 模型预热完成
+2025-08-30 23:40:59,187 - INFO - 模型加载成功
+2025-08-30 23:45:15,055 - INFO - 配置文件加载成功
+2025-08-30 23:45:15,210 - INFO - 使用设备: GPU: NVIDIA GeForce GTX 1060 3GB
+2025-08-30 23:45:15,378 - INFO - 启用半精度推理 (FP16)
+2025-08-30 23:45:15,495 - INFO - 开始模型预热... (迭代次数: 10)
+2025-08-30 23:45:17,838 - INFO - 模型预热进度: 1/10
+2025-08-30 23:45:17,885 - INFO - 模型预热进度: 4/10
+2025-08-30 23:45:17,929 - INFO - 模型预热进度: 7/10
+2025-08-30 23:45:17,971 - INFO - 模型预热进度: 10/10
+2025-08-30 23:45:17,975 - INFO - 模型预热完成
+2025-08-30 23:45:17,978 - INFO - 模型加载成功
+2025-08-30 23:47:33,787 - INFO - 设置捕获区域: (403.0, 388.0) 795.0x107.0
+2025-08-30 23:47:40,803 - INFO - 开始实时检测
+2025-08-30 23:52:03,472 - INFO - 停止检测
+2025-08-31 00:16:20,712 - INFO - 配置文件加载成功
+2025-08-31 00:16:20,917 - INFO - 使用设备: GPU: NVIDIA GeForce GTX 1060 3GB
+2025-08-31 00:16:21,095 - INFO - 启用半精度推理 (FP16)
+2025-08-31 00:16:21,216 - INFO - 开始模型预热... (迭代次数: 10)
+2025-08-31 00:16:23,657 - INFO - 模型预热进度: 1/10
+2025-08-31 00:16:23,703 - INFO - 模型预热进度: 4/10
+2025-08-31 00:16:23,742 - INFO - 模型预热进度: 7/10
+2025-08-31 00:16:23,795 - INFO - 模型预热进度: 10/10
+2025-08-31 00:16:23,801 - INFO - 模型预热完成
+2025-08-31 00:16:23,831 - INFO - 模型加载成功
+2025-08-31 00:17:08,462 - INFO - 设置捕获区域: (403.0, 53.0) 795.0x441.0
+2025-08-31 00:17:11,055 - INFO - 开始实时检测
+2025-08-31 00:19:17,137 - INFO - 停止检测
+2025-08-31 15:17:53,082 - INFO - 配置文件加载成功
+2025-08-31 15:17:54,001 - INFO - 使用设备: GPU: NVIDIA GeForce GTX 1060 3GB
+2025-08-31 15:17:54,275 - INFO - 启用半精度推理 (FP16)
+2025-08-31 15:17:54,435 - INFO - 开始模型预热... (迭代次数: 10)
+2025-08-31 15:17:58,979 - INFO - 模型预热进度: 1/10
+2025-08-31 15:17:59,026 - INFO - 模型预热进度: 4/10
+2025-08-31 15:17:59,081 - INFO - 模型预热进度: 7/10
+2025-08-31 15:17:59,127 - INFO - 模型预热进度: 10/10
+2025-08-31 15:17:59,134 - INFO - 模型预热完成
+2025-08-31 15:17:59,165 - INFO - 模型加载成功
+2025-08-31 15:18:40,358 - INFO - 设置捕获区域: (476.0, 71.0) 970.0x547.0
+2025-08-31 15:18:42,169 - INFO - 开始实时检测
+2025-08-31 15:19:27,489 - INFO - 设置捕获区域: (83.0, 73.0) 968.0x542.0
+2025-08-31 15:20:39,975 - INFO - 使用设备: GPU: NVIDIA GeForce GTX 1060 3GB
+2025-08-31 15:20:40,022 - INFO - 启用半精度推理 (FP16)
+2025-08-31 15:20:40,082 - INFO - 开始模型预热... (迭代次数: 10)
+2025-08-31 15:20:40,185 - INFO - 模型预热进度: 1/10
+2025-08-31 15:20:40,242 - INFO - 模型预热进度: 4/10
+2025-08-31 15:20:40,280 - INFO - 模型预热进度: 7/10
+2025-08-31 15:20:40,318 - INFO - 模型预热进度: 10/10
+2025-08-31 15:20:40,321 - INFO - 模型预热完成
+2025-08-31 15:20:40,323 - INFO - 模型加载成功
+2025-08-31 16:52:11,062 - INFO - 配置文件加载成功
+2025-08-31 16:52:11,325 - INFO - 使用设备: GPU: NVIDIA GeForce GTX 1060 3GB
+2025-08-31 16:52:11,495 - INFO - 启用半精度推理 (FP16)
+2025-08-31 16:52:11,585 - INFO - 开始模型预热... (迭代次数: 10)
+2025-08-31 16:52:14,002 - INFO - 模型预热进度: 1/10
+2025-08-31 16:52:14,052 - INFO - 模型预热进度: 4/10
+2025-08-31 16:52:14,095 - INFO - 模型预热进度: 7/10
+2025-08-31 16:52:14,139 - INFO - 模型预热进度: 10/10
+2025-08-31 16:52:14,143 - INFO - 模型预热完成
+2025-08-31 16:52:14,146 - INFO - 模型加载成功
+2025-08-31 16:52:45,720 - INFO - 设置捕获区域: (90.0, 480.0) 374.0x97.0
+2025-08-31 16:52:50,703 - INFO - 设置捕获区域: (84.0, 72.0) 970.0x544.0
+2025-08-31 16:52:51,927 - INFO - 开始实时检测
+2025-08-31 17:00:23,505 - INFO - 配置文件加载成功
+2025-08-31 17:00:23,682 - INFO - 使用设备: GPU: NVIDIA GeForce GTX 1060 3GB
+2025-08-31 17:00:23,858 - INFO - 启用半精度推理 (FP16)
+2025-08-31 17:00:23,986 - INFO - 开始模型预热... (迭代次数: 10)
+2025-08-31 17:00:26,498 - INFO - 模型预热进度: 1/10
+2025-08-31 17:00:26,546 - INFO - 模型预热进度: 4/10
+2025-08-31 17:00:26,588 - INFO - 模型预热进度: 7/10
+2025-08-31 17:00:26,633 - INFO - 模型预热进度: 10/10
+2025-08-31 17:00:26,637 - INFO - 模型预热完成
+2025-08-31 17:00:26,640 - INFO - 模型加载成功
+2025-08-31 17:00:37,706 - INFO - 设置捕获区域: (83.0, 71.0) 973.0x547.0
+2025-08-31 17:00:39,150 - INFO - 开始实时检测
+2025-08-31 20:50:27,395 - INFO - 配置文件加载成功
+2025-08-31 20:50:28,315 - INFO - 使用设备: GPU: NVIDIA GeForce GTX 1060 3GB
+2025-08-31 20:50:28,557 - INFO - 启用半精度推理 (FP16)
+2025-08-31 20:50:28,694 - INFO - 开始模型预热... (迭代次数: 10)
+2025-08-31 20:50:39,543 - INFO - 模型预热进度: 1/10
+2025-08-31 20:50:39,637 - INFO - 模型预热进度: 4/10
+2025-08-31 20:50:39,684 - INFO - 模型预热进度: 7/10
+2025-08-31 20:50:39,727 - INFO - 模型预热进度: 10/10
+2025-08-31 20:50:39,734 - INFO - 模型预热完成
+2025-08-31 20:50:39,765 - INFO - 模型加载成功
+2025-08-31 20:51:13,980 - INFO - 设置捕获区域: (206.0, 54.0) 903.0x509.0
+2025-08-31 20:51:15,793 - INFO - 开始实时检测
+2025-08-31 20:56:01,866 - INFO - 配置文件加载成功
+2025-08-31 20:56:02,038 - INFO - 使用设备: GPU: NVIDIA GeForce GTX 1060 3GB
+2025-08-31 20:56:02,200 - INFO - 启用半精度推理 (FP16)
+2025-08-31 20:56:02,300 - INFO - 开始模型预热... (迭代次数: 10)
+2025-08-31 20:56:04,588 - INFO - 模型预热进度: 1/10
+2025-08-31 20:56:04,631 - INFO - 模型预热进度: 4/10
+2025-08-31 20:56:04,670 - INFO - 模型预热进度: 7/10
+2025-08-31 20:56:04,717 - INFO - 模型预热进度: 10/10
+2025-08-31 20:56:04,720 - INFO - 模型预热完成
+2025-08-31 20:56:04,726 - INFO - 模型加载成功
+2025-08-31 20:57:00,865 - INFO - 设置捕获区域: (125.0, 480.0) 965.0x139.0
+2025-08-31 20:57:02,231 - INFO - 开始实时检测
+2025-08-31 20:57:11,561 - INFO - 设置捕获区域: (123.0, 62.0) 964.0x560.0
+2025-08-31 20:58:14,844 - INFO - 检测结果已清空
+2025-08-31 20:58:27,024 - INFO - 停止检测
+2025-08-31 21:28:05,259 - INFO - 配置文件加载成功
+2025-08-31 21:28:05,484 - INFO - 使用设备: GPU: NVIDIA GeForce GTX 1060 3GB
+2025-08-31 21:28:05,692 - INFO - 启用半精度推理 (FP16)
+2025-08-31 21:28:05,795 - INFO - 开始模型预热... (迭代次数: 10)
+2025-08-31 21:28:09,516 - INFO - 模型预热进度: 1/10
+2025-08-31 21:28:09,557 - INFO - 模型预热进度: 4/10
+2025-08-31 21:28:09,595 - INFO - 模型预热进度: 7/10
+2025-08-31 21:28:09,636 - INFO - 模型预热进度: 10/10
+2025-08-31 21:28:09,640 - INFO - 模型预热完成
+2025-08-31 21:28:09,643 - INFO - 模型加载成功
+2025-08-31 21:52:40,731 - INFO - 配置文件加载成功
+2025-08-31 21:52:41,043 - INFO - 使用设备: GPU: NVIDIA GeForce GTX 1060 3GB
+2025-08-31 21:52:41,322 - INFO - 启用半精度推理 (FP16)
+2025-08-31 21:52:41,461 - INFO - 开始模型预热... (迭代次数: 10)
+2025-08-31 21:52:45,250 - INFO - 模型预热进度: 1/10
+2025-08-31 21:52:45,292 - INFO - 模型预热进度: 4/10
+2025-08-31 21:52:45,331 - INFO - 模型预热进度: 7/10
+2025-08-31 21:52:45,379 - INFO - 模型预热进度: 10/10
+2025-08-31 21:52:45,386 - INFO - 模型预热完成
+2025-08-31 21:52:45,415 - INFO - 模型加载成功
+2025-08-31 21:53:33,961 - INFO - 设置捕获区域: (239.0, 458.0) 1014.0x171.0
+2025-08-31 21:53:37,416 - INFO - 设置捕获区域: (239.0, 493.0) 956.0x62.0
+2025-08-31 21:53:41,906 - INFO - 设置捕获区域: (233.0, 47.0) 1026.0x575.0
+2025-08-31 21:53:45,169 - INFO - 开始实时检测
+2025-08-31 21:54:30,289 - INFO - 停止检测

@@ -1,0 +1,39 @@
+# YOLOv8 麻将河牌识别数据集配置
+path: ./dataset  # 数据集根目录
+train: images/train  # 训练图像路径
+val: images/train  # 验证图像路径（这里用训练集的一部分作为验证集）
+
+# 类别数量和名称 - 更新为102个河牌类别
+nc: 102  # 类别数量
+names: [
+  # 自己和对家打出的河牌（正常方向）
+  'river_normal_1wan', 'river_normal_2wan', 'river_normal_3wan', 'river_normal_4wan', 'river_normal_5wan', 
+  'river_normal_6wan', 'river_normal_7wan', 'river_normal_8wan', 'river_normal_9wan',
+  'river_normal_1tong', 'river_normal_2tong', 'river_normal_3tong', 'river_normal_4tong', 'river_normal_5tong', 
+  'river_normal_6tong', 'river_normal_7tong', 'river_normal_8tong', 'river_normal_9tong',
+  'river_normal_1tiao', 'river_normal_2tiao', 'river_normal_3tiao', 'river_normal_4tiao', 'river_normal_5tiao', 
+  'river_normal_6tiao', 'river_normal_7tiao', 'river_normal_8tiao', 'river_normal_9tiao',
+  'river_normal_dongfeng', 'river_normal_nanfeng', 'river_normal_xifeng', 'river_normal_beifeng', 
+  'river_normal_hongzhong', 'river_normal_facai', 'river_normal_baiban',
+  
+  # 上家打出的河牌（顺时针90度旋转）
+  'river_cw_1wan', 'river_cw_2wan', 'river_cw_3wan', 'river_cw_4wan', 'river_cw_5wan', 
+  'river_cw_6wan', 'river_cw_7wan', 'river_cw_8wan', 'river_cw_9wan',
+  'river_cw_1tong', 'river_cw_2tong', 'river_cw_3tong', 'river_cw_4tong', 'river_cw_5tong', 
+  'river_cw_6tong', 'river_cw_7tong', 'river_cw_8tong', 'river_cw_9tong',
+  'river_cw_1tiao', 'river_cw_2tiao', 'river_cw_3tiao', 'river_cw_4tiao', 'river_cw_5tiao', 
+  'river_cw_6tiao', 'river_cw_7tiao', 'river_cw_8tiao', 'river_cw_9tiao',
+  'river_cw_dongfeng', 'river_cw_nanfeng', 'river_cw_xifeng', 'river_cw_beifeng', 
+  'river_cw_hongzhong', 'river_cw_facai', 'river_cw_baiban',
+  
+  # 下家打出的河牌（逆时针90度旋转）
+  'river_ccw_1wan', 'river_ccw_2wan', 'river_ccw_3wan', 'river_ccw_4wan', 'river_ccw_5wan', 
+  'river_ccw_6wan', 'river_ccw_7wan', 'river_ccw_8wan', 'river_ccw_9wan',
+  'river_ccw_1tong', 'river_ccw_2tong', 'river_ccw_3tong', 'river_ccw_4tong', 'river_ccw_5tong', 
+  'river_ccw_6tong', 'river_ccw_7tong', 'river_ccw_8tong', 'river_ccw_9tong',
+  'river_ccw_1tiao', 'river_ccw_2tiao', 'river_ccw_3tiao', 'river_ccw_4tiao', 'river_ccw_5tiao', 
+  'river_ccw_6tiao', 'river_ccw_7tiao', 'river_ccw_8tiao', 'river_ccw_9tiao',
+  'river_ccw_dongfeng', 'river_ccw_nanfeng', 'river_ccw_xifeng', 'river_ccw_beifeng', 
+  'river_ccw_hongzhong', 'river_ccw_facai', 'river_ccw_baiban'
+]
+

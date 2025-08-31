@@ -1,0 +1,59 @@
+{
+  "export_time": "2025-08-29T18:32:38.455373",
+  "model_path": "runs/detect/train5/weights/best.pt",
+  "capture_region": [
+    851,
+    508,
+    1055,
+    147
+  ],
+  "class_names": [
+    "1wan",
+    "2wan",
+    "3wan",
+    "4wan",
+    "5wan",
+    "6wan",
+    "7wan",
+    "8wan",
+    "9wan",
+    "1tong",
+    "2tong",
+    "3tong",
+    "4tong",
+    "5tong",
+    "6tong",
+    "7tong",
+    "8tong",
+    "9tong",
+    "1tiao",
+    "2tiao",
+    "3tiao",
+    "4tiao",
+    "5tiao",
+    "6tiao",
+    "7tiao",
+    "8tiao",
+    "9tiao",
+    "dongfeng",
+    "nanfeng",
+    "xifeng",
+    "beifeng",
+    "hongzhong",
+    "facai",
+    "baiban"
+  ],
+  "detection_history": [
+    {
+      "timestamp": "2025-08-29T18:30:47.548128",
+      "cards": [
+        {
+          "name": "xifeng",
+          "confidence": 0.9812043905258179,
+          "bbox": [
+            803.9655151367188,
+            31.22311782836914,
+            887.3903198242188,
+            146.72378540039062
+          ],
+          "center_x": 
